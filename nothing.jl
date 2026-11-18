@@ -1,7 +1,6 @@
 using BenchmarkTools, Random
 
-# il nothing in chiamata a funzione va evitato: appesantisce il codice
-
+# avoid nothing in function calls
 x = rand(100, 100)
 
 function f1(
@@ -19,8 +18,7 @@ function f1(
     return x * d .+ a .- b .+ c
 end
 
-# questa forma è preferibile:
-
+# this is the correct form
 function f2(
     x::Matrix{T};
     a::Int=10,

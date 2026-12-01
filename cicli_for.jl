@@ -1,3 +1,9 @@
+# DA LEGGERE:
+# https://discourse.julialang.org/t/multi-threaded-code-with-dynamic-scheduler-and-mutable-data/97887/4
+# https://github.com/JuliaFolds2/ChunkSplitters.jl
+# https://julialang.org/blog/2023/07/PSA-dont-use-threadid/
+# https://m3g.github.io/JuliaNotes.jl/stable/loadbalancing/
+
 # to be preferred over map or broadcast: the compiler makes them more efficient
 
 # NEVER allocate memory inside a for loop. If the loop needs scratch memory,
